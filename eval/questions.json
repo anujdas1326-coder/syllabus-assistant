@@ -1,0 +1,23 @@
+[
+  {
+    "question": "Which topics are covered in unit 1 of DBMS?",
+    "keywords": ["ER model"],
+    "expected_source": "DBMS_syllabus.pdf",
+    "expected_page": 1,
+    "answerable": true
+  },
+  {
+    "question": "What is the minimum attendance required to sit for exams?",
+    "keywords": ["75"],
+    "expected_source": "exam_rules.pdf",
+    "expected_page": 1,
+    "answerable": true
+  },
+  {
+    "question": "What is the price of a samosa in the canteen?",
+    "keywords": [],
+    "expected_source": null,
+    "expected_page": null,
+    "answerable": false
+  }
+]
